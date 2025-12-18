@@ -1,0 +1,15 @@
+.todo-container {
+     text-align: center;
+    margin-top: 60px;
+}
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+
+.todo-container {
+  text-align: center;
+}
